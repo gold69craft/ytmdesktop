@@ -95,6 +95,10 @@ Project currently doesn't have Locales, so Ignore this for now.
 Navigate to [ytmdesktop-locales](https://github.com/ytmdesktop/ytmdesktop-locales) and follow the instructions there.
 -->
 
+## Code of Conduct
+
+Please read our [Code of Conduct](CODE_OF_CONDUCT.md). Violations should be reported to novustheory@gmail.com.
+
 ## Contributors
 
 A Thank you to all the contributors throughout the project, without their work this project would have just been a small project and never expanded to where it is now.
